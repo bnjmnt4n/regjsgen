@@ -1,6 +1,6 @@
 {
   "name": "regjsgen",
-  "version": "0.8.0",
+  "version": "0.9.0",
   "description": "Generate regular expressions from regjsparser’s AST.",
   "homepage": "https://github.com/bnjmnt4n/regjsgen",
   "main": "regjsgen.js",
@@ -18,7 +18,7 @@
   },
   "repository": {
     "type": "git",
-    "url": "https://github.com/bnjmnt4n/regjsgen.git"
+    "url": "git+https://github.com/bnjmnt4n/regjsgen.git"
   },
   "bugs": "https://github.com/bnjmnt4n/regjsgen/issues",
   "files": [

@@ -1,6 +1,6 @@
 /*!
- * regjsgen 0.8.0
- * Copyright 2014-2023 Benjamin Tan <https://ofcr.se/>
+ * regjsgen 0.9.0
+ * Copyright 2014-2026 Benjamin Tan <https://ofcr.se/>
  * Available under the MIT license <https://github.com/bnjmnt4n/regjsgen/blob/main/LICENSE-MIT.txt>
  */
 ;(function() {
